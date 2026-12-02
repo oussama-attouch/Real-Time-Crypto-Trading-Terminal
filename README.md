@@ -9,7 +9,7 @@ layer.
 
 ![Trading Terminal](docs/screenshot.png)
 
-> Drop your screenshot at `docs/screenshot.png` and it renders here.
+*BTCUSDT perpetual — live L2 depth from `@depth20@100ms`, 1-minute candles with volume, the trade tape, and the CQRS order ticket.*
 
 ---
 
