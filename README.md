@@ -7,7 +7,7 @@ trade tape on the read side, and a persisted, event-driven order path on the wri
 Every number that crosses a boundary is a decimal string — no `float`, no `double`, at any
 layer.
 
-![Trading Terminal](docs/screenshot.png)
+![Trading Terminal](docs/screenshot1.png)
 
 *BTCUSDT perpetual — live L2 depth from `@depth20@100ms`, 1-minute candles with volume, the trade tape, and the CQRS order ticket.*
 
