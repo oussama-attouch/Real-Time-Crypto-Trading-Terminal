@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { useTradingStore } from '../store/tradingStore';
 import type { CandleEvent } from '../types/trade';
+import { formatPrice } from '../utils/format';
 
 /**
  * Symbol, live price, 24h change on the left; the stats strip in the middle; the
@@ -120,7 +121,7 @@ export function TopBar(): JSX.Element {
         </span>
         <span className="topbar__price-row">
           <span className={`topbar__price topbar__price--${lastPriceChange}`}>
-            {lastPrice === '' ? '—' : lastPrice}
+            {lastPrice === '' ? '—' : formatPrice(lastPrice)}
           </span>
           <span className={`topbar__change topbar__change--${changeDirection}`}>
             {changePercent === null
